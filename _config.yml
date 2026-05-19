@@ -1,0 +1,6 @@
+title: Academic Researcher Website Template
+description: A single-page academic website template for a researcher profile, CV highlights, publications, abstracts, and software links.
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty

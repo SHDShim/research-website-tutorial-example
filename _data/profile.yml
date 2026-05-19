@@ -1,0 +1,79 @@
+name: Your Name
+position: Academic Researcher
+bio: >-
+  Write a concise first-person or third-person biography here. Summarize your
+  research field, main methods, and the scientific questions that connect your
+  current projects.
+
+contact:
+  - label: Email
+    url: mailto:your.name@example.edu
+  - label: Google Scholar
+    url: https://scholar.google.com/
+  - label: ORCID
+    url: https://orcid.org/
+  - label: GitHub
+    url: https://github.com/your-username
+
+highlights:
+  - label: Affiliation
+    value: Department or Research Institute
+  - label: Location
+    value: City, Country
+  - label: Methods
+    value: Experiments, computation, data analysis
+  - label: CV
+    value: Add a PDF link when ready
+
+research_interests:
+  - Planetary interiors
+  - High-pressure mineral physics
+  - Materials under extreme conditions
+  - Comparative planetary science
+  - Scientific computing and reproducible workflows
+
+projects:
+  - title: Project Title One
+    summary: >-
+      Describe the scientific question, approach, and expected contribution in
+      two or three sentences.
+  - title: Project Title Two
+    summary: >-
+      Summarize a second active research direction, including methods,
+      collaborators, or datasets where relevant.
+  - title: Project Title Three
+    summary: >-
+      Use this space for an emerging project, student-led effort, or
+      interdisciplinary collaboration.
+
+publications:
+  - citation: >-
+      Author, A., Author, B., and Author, C. (2026). Title of selected paper.
+      Journal Name, 12, 100-115.
+    url: https://doi.org/
+  - citation: >-
+      Author, A. and Author, B. (2025). Title of another selected paper.
+      Journal Name, 11, 50-64.
+    url: https://doi.org/
+
+conference_abstracts:
+  - citation: >-
+      Author, A. (2026). Title of conference abstract. Conference Name,
+      Location.
+    url: https://example.edu/
+  - citation: >-
+      Author, A. and Collaborator, B. (2025). Title of invited or contributed
+      presentation. Workshop or Meeting Name.
+    url: https://example.edu/
+
+software:
+  - name: research-toolkit
+    summary: >-
+      A reproducible Python package or notebook collection for analyzing
+      research data.
+    url: https://github.com/your-username/research-toolkit
+  - name: model-workflows
+    summary: >-
+      Example scripts, notebooks, or workflows used in current research
+      projects.
+    url: https://github.com/your-username/model-workflows

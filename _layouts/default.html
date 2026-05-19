@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% include head.html %}
+</head>
+<body>
+  <div class="site-frame">
+    <header class="site-header">
+      <a class="brand" href="{{ '/index.html' | relative_url }}">{{ site.data.profile.name }}</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#bio">Bio</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#abstracts">Abstracts</a>
+        <a href="#software">Software</a>
+      </nav>
+    </header>
+
+    <main>
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <p>Update this template by editing <code>_data/profile.yml</code>.</p>
+    </footer>
+  </div>
+</body>
+</html>
