@@ -1,3 +1,8 @@
+---
+name: preview-website
+description: Build, serve, inspect, or verify this Jekyll-based academic research website locally, including checking expected single-page sections and reporting build or dependency issues.
+---
+
 # Preview Website
 
 Use this skill when the user wants to build, serve, inspect, or verify the

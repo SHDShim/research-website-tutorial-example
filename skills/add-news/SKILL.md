@@ -1,3 +1,8 @@
+---
+name: add-news
+description: Add a concise public update, announcement, or recent activity item to this academic research website while preserving privacy and the existing single-page content model.
+---
+
 # Add News
 
 Use this skill when the user wants to add a short update, announcement, or
