@@ -22,6 +22,7 @@ Key files:
 - `index.md`: single-page template
 - `_layouts/default.html`: shared HTML shell and navigation
 - `styles.css`: shared site styling
+- `skills/*/SKILL.md`: tutorial skills for common Codex website workflows
 
 ## Local development (Jekyll)
 
@@ -38,3 +39,10 @@ Key files:
 - Keep publication and abstract citations in a consistent academic style.
 - Replace placeholder URLs with real DOI, ORCID, Google Scholar, and GitHub
   links when preparing the public version.
+
+## Tutorial Skills
+
+The `skills/` directory contains anonymized Codex skill examples:
+
+- `preview-website`: build, serve, and verify the local Jekyll site
+- `add-news`: add public-facing website updates when a news section is needed

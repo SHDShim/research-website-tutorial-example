@@ -21,3 +21,11 @@ institutions, domains, photographs, or CV files unless the user explicitly asks.
 - Keep dependencies minimal.
 - Do not edit generated files in `_site`.
 - Run `bundle exec jekyll build` after structural changes when possible.
+
+## Repository-Local Skills
+
+- Keep tutorial skills in `skills/*/SKILL.md`.
+- Skills must be generic and must not include personal names, institution names,
+  private URLs, credentials, or machine-specific paths.
+- Review skills for privacy before presenting this repository as a public
+  tutorial template.
